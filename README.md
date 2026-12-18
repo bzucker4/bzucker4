@@ -32,6 +32,6 @@ Find broken web links, see which notes use them, and replace dead links with arc
 
 ## Support the work
 
-If a tool catches a bug or saves you time, I’d love to hear how you used it. Open an issue in the project with feedback or a reproducible example.
+[**Sponsor Atlas Creative**](https://github.com/sponsors/bzucker4) to help me maintain Blastgate’s policy examples, test GitHub Actions against new runner versions, and keep migration demos reproducible.
 
-[**Become a GitHub Sponsor →**](https://github.com/sponsors/bzucker4) to support ongoing development and maintenance, especially work on Blastgate.
+If a tool caught a problem, open an issue in that project with a small, anonymized example. Include what you expected and what happened so I can turn it into a regression test. Please report security issues privately.
