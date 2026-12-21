@@ -23,6 +23,12 @@ Test a migration against the version of your app still running in production. Ru
 **[Release Asset Check](https://github.com/bzucker4/release-asset-check)**  
 Check that the files people need are present after a build or a GitHub Release upload. Flag missing, empty, incomplete, or oversized assets.
 
+## Self-hosting
+
+[Docker Health Check](https://github.com/bzucker4/docker-health-check) checks container status, disk space, memory and backup age. Start with the free [Uptime Kuma migration checklist](https://github.com/bzucker4/docker-health-check/blob/main/uptime-kuma-v1-to-v2.md) if you’re upgrading an existing server.
+
+I sell the [Self-Hosted Essentials Bundle on Whop](https://whop.com/checkout/plan_eLapvZZyD639N?utm_source=github&utm_medium=referral&utm_campaign=docker_ops&utm_content=profile_bundle) for $59 once. It includes Docker deployment files for analytics, uptime, server alerts and backups. Hosting is separate.
+
 ## Notes and research
 
 **[Link Rot Checker for Obsidian](https://github.com/bzucker4/obsidian-link-rot-checker)**  
